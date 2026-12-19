@@ -1,0 +1,51 @@
+Previous Column,Original Column,Matching Values,Mismatches,Match Percentage
+Creativity,EXT1,100000,0,100.0
+Intellectual Curiosity,EXT2,100000,0,100.0
+Preference for Novelty,EXT3,100000,0,100.0
+Openness to Diverse Cultures,EXT4,100000,0,100.0
+Artistic Interests,EXT5,100000,0,100.0
+Organizational Skills,EXT6,100000,0,100.0
+Reliability,EXT7,100000,0,100.0
+Punctuality,EXT8,100000,0,100.0
+Attention to Detail,EXT9,100000,0,100.0
+Work Ethic,EXT10,100000,0,100.0
+Sociability,EST1,100000,0,100.0
+Energy Levels,EST2,100000,0,100.0
+Assertiveness,EST3,100000,0,100.0
+Talkativeness,EST4,100000,0,100.0
+Enthusiasm for Social Gatherings,EST5,100000,0,100.0
+Compassion,EST6,100000,0,100.0
+Cooperation,EST7,100000,0,100.0
+Trust in Others,EST8,100000,0,100.0
+Altruism,EST9,100000,0,100.0
+Modesty,EST10,100000,0,100.0
+Stress Management,AGR1,100000,0,100.0
+Emotional Stability,AGR2,100000,0,100.0
+Anxiety Levels,AGR3,100000,0,100.0
+Mood Swings,AGR4,100000,0,100.0
+Anger Management,AGR5,100000,0,100.0
+Sleeping Patterns,AGR6,100000,0,100.0
+Eating Habits,AGR7,100000,0,100.0
+Cleanliness and Hygiene,AGR8,100000,0,100.0
+Exercise Routines,AGR9,100000,0,100.0
+Smoking and Drinking Habits,AGR10,100000,0,100.0
+Music Preferences,CSN1,100000,0,100.0
+Movie/TV Show Genres,CSN2,100000,0,100.0
+Reading and Literature,CSN3,100000,0,100.0
+Sports and Outdoor Activities,CSN4,100000,0,100.0
+Cooking and Culinary Interests,CSN5,100000,0,100.0
+Frequency of Hosting Guests,CSN6,100000,0,100.0
+Participation in Community Events,CSN7,100000,0,100.0
+Networking and Socializing Habits,CSN8,100000,0,100.0
+Preference for Quiet vs. Lively Environment,CSN9,100000,0,100.0
+Travel and Exploration Interests,CSN10,100000,0,100.0
+Listening Skills,OPN1,100000,0,100.0
+Conflict Resolution Abilities,OPN2,100000,0,100.0
+Openness to Feedback,OPN3,100000,0,100.0
+Expressiveness,OPN4,100000,0,100.0
+Empathy in Communication,OPN5,100000,0,100.0
+Political Views,OPN6,100000,0,100.0
+Religious Beliefs,OPN7,100000,0,100.0
+Cultural Values,OPN8,100000,0,100.0
+Attitudes Towards Money and Finances,OPN9,100000,0,100.0
+Views on Personal and Shared Spaces,OPN10,100000,0,100.0
