@@ -1,0 +1,68 @@
+{
+    "dataset": "OpenPsychometrics IPIP-FFM",
+    "source": "https://openpsychometrics.org/_rawdata/IPIP-FFM-data-8Nov2018.zip",
+    "release_date": "2018-11-08",
+    "original_records": 1015341,
+    "retained_records": 602261,
+    "valid_response_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "complete_cases_only": true,
+    "required_IPC": 1,
+    "exclude_straightlining": true,
+    "minimum_completion_seconds": 50,
+    "remove_identical_response_patterns": false,
+    "exclude_timing_anomalies": false,
+    "reverse_scoring_formula": "6 - x",
+    "reverse_keys": {
+        "EXT": [
+            2,
+            4,
+            6,
+            8,
+            10
+        ],
+        "EST": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+        ],
+        "AGR": [
+            1,
+            3,
+            5,
+            7
+        ],
+        "CSN": [
+            2,
+            4,
+            6,
+            8
+        ],
+        "OPN": [
+            2,
+            4,
+            6
+        ]
+    },
+    "trait_names": {
+        "EXT": "Extraversion",
+        "EST": "Emotional_Stability",
+        "AGR": "Agreeableness",
+        "CSN": "Conscientiousness",
+        "OPN": "Intellect_Imagination"
+    },
+    "aggregation": "sum",
+    "standardization_applied": false,
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.3.5"
+}
