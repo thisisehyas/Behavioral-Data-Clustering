@@ -76,3 +76,31 @@ dist/
 build/
 .eggs/
 
+# ---------------------------
+# IPIP research extension
+# ---------------------------
+
+# Original and processed datasets
+*.parquet
+IPIP-FFM-data-8Nov2018/
+IPIP-FFM-data-8Nov2018.zip
+data-final.csv
+ipip_preprocessing.zip
+ipip_preprocessing/
+dataset/raw/
+dataset/processed/
+
+# Local sampling indices
+ipip_sample_ids.npy
+
+# Local research outputs
+outputs/ipip/
+
+# Original dataset
+dataset/*.zip
+dataset/*.csv
+dataset/*.part
+
+# Python
+__pycache__/
+.venv/
