@@ -6,9 +6,10 @@ scikit-learn==1.8.0
 
 # Data handling and numerical computation
 numpy==2.3.5
-pandas==2.3.3
+pandas==3.1.2
 scipy==1.16.3
 openpyxl==3.1.5
+pyarrow==26.0.1
 
 # Dimensionality reduction and visualization
 umap-learn==0.5.9.post2
