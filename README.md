@@ -49,9 +49,11 @@ To examine whether individuals with different psychological, behavioral, and lif
 
 **Relevant notebooks:**
 
-- notebooks/thesis_kmeans_clustering.ipynb
-- notebooks/thesis_comparative_clustering.ipynb
-- notebooks/thesis_clustering_and_compatibility_scoring.ipynb
+- [K-Means clustering and feature engineering](./notebooks/thesis_kmeans_clustering.ipynb)
+- [Comparative clustering experiments](./notebooks/thesis_comparative_clustering.ipynb)
+- [Hierarchical clustering and compatibility scoring](./notebooks/thesis_clustering_and_compatibility_scoring.ipynb)
+
+- [English thesis summary (4 pages, PDF)](./bachelor-thesis/Research-Summary-English.pdf)
 
 ---
 
@@ -117,6 +119,10 @@ To reduce dimensionality and improve interpretability, the 50 original features 
 
 ```text
 .
+├── bachelor-thesis/
+│   ├── README.md
+│   └── Research-Summary-English.pdf
+│
 ├── dataset/
 │   ├── primary_dataset.xlsx
 │   ├── compressed_features.xlsx
