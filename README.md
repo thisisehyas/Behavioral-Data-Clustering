@@ -24,10 +24,12 @@ The seven group means were features designed for the initial experiments. The ex
 
 The thesis compared K-Means, Spectral Clustering, DBSCAN, hierarchical clustering, and Kernel K-Means across several feature representations. It also explored whether cluster membership could contribute to a roommate matching score.
 
-- Spectral Clustering on the seven group means achieved a silhouette score of approximately 0.71. DBSCAN on the 50 response columns achieved approximately 0.69. These scores describe separation within each representation.
+- Spectral Clustering on three composite features achieved a silhouette score of approximately 0.71 on a sample of 3,000 records. DBSCAN on the 50 response columns achieved approximately 0.69. These scores describe separation within their respective representations.
 - The [matching experiment](notebooks/thesis_clustering_and_compatibility_scoring.ipynb) evaluated approximately 500,000 pairs using 70% cosine similarity and 30% cluster-membership similarity. The resulting 0–4 score measures similarity.
 
 The thesis was defended and received **20/20**.
+
+[Thesis overview and methodology](./bachelor-thesis/) · [English research summary (PDF)](./bachelor-thesis/Research-Summary-English.pdf)
 
 ### Part II — Deep clustering and evaluation
 
@@ -54,6 +56,7 @@ The [preprocessing notebook](notebooks/ipip/01_dataset_provenance_and_quality_au
 
 | Location | Contents |
 | --- | --- |
+| [bachelor-thesis/](./bachelor-thesis/) | Undergraduate thesis overview, and English research summary |
 | [notebooks/](notebooks/) | Thesis, deep clustering, and IPIP analyses |
 | [src/dec/](src/dec/) | Autoencoder, clustering layer, and training code |
 | [experiments/](experiments/), [analysis/](analysis/), [docs/](docs/) | Experiment scripts, evaluation, and documentation |
