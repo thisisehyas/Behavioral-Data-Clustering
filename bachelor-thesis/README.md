@@ -2,9 +2,9 @@
 
 **Bachelor's Thesis in Computer Engineering**  
 
-[English Research Summary](Thesis-Summary-English.pdf) ·
-[Implementation](#implementation) ·
-[Subsequent Research](#subsequent-research)
+[English Research Summary](./Research-Summary-English.pdf) ·
+[Implementation](#7-implementation) ·
+[Subsequent Research](#9-subsequent-research)
 
 ## 1. Overview
 
@@ -118,7 +118,7 @@ to interpret differences in response patterns across the dataset.
 
 | Method | Feature representation | Silhouette Score |
 |---|---|---:|
-| Spectral Clustering | Seven composite features | ~0.71 |
+| Spectral Clustering | Three composite features (3,000 records) | ~0.71 |
 | DBSCAN | Original 50 features | ~0.69 |
 
 The experiments revealed two principal groups alongside finer
